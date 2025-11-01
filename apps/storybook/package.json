@@ -28,7 +28,7 @@
     "@bokehboard/typescript-config": "workspace:*",
     "@chromatic-com/storybook": "^4.1.1",
     "@storybook/addon-a11y": "^9.1.5",
-    "@storybook/addon-onboarding": "^9.1.5",
+    "@storybook/addon-onboarding": "^10.0.2",
     "@storybook/addon-themes": "^9.1.5",
     "@storybook/nextjs": "^9.1.5",
     "@storybook/react": "^9.1.5",
