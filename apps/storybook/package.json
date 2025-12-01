@@ -37,7 +37,7 @@
     "@types/react-dom": "catalog:",
     "chromatic": "^13.1.4",
     "postcss": "catalog:",
-    "storybook": "^9.1.5",
+    "storybook": "^10.0.2",
     "tailwindcss": "catalog:",
     "typescript": "catalog:"
   }
