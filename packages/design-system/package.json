@@ -48,7 +48,7 @@
     "react-day-picker": "^8.10.1",
     "react-hook-form": "catalog:design",
     "react-moveable": "^0.56.0",
-    "react-resizable-panels": "^3.0.2",
+    "react-resizable-panels": "^3.0.6",
     "recharts": "catalog:design",
     "server-only": "^0.0.1",
     "sonner": "catalog:design",
